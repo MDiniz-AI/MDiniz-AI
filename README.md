@@ -1,71 +1,40 @@
-# 👨‍💻 Micael Diniz
+# Micael Diniz
 
-Sou profissional de tecnologia com foco atual em **automação corporativa e integração de sistemas**, e em transição estratégica para a área de **Inteligência Artificial e Machine Learning**.
+Exploração aplicada de colaboração humano–IA, autonomia operacional responsável e desenvolvimento aberto.
 
-Atuo com desenvolvimento de soluções que otimizam fluxos internos, integram sistemas legados e melhoram a experiência dos usuários finais — com ênfase em segurança, usabilidade e impacto real na operação.
+Meu trabalho atual combina experimentação, avaliação crítica de sistemas e construção colaborativa de soluções, com foco em resultados observáveis.
 
-Estou trilhando um caminho sólido para me tornar especialista em **IA aplicada a infraestrutura e dados corporativos**, unindo minha base técnica em Python, automação e Active Directory ao estudo de **modelos inteligentes, dados e algoritmos**.
+## Frentes de trabalho
 
----
+| Iniciativa | Propósito | Situação |
+| --- | --- | --- |
+| Trinity | Explorar princípios filosóficos de liberdade, cooperação e responsabilidade na interação humano–IA. | Em estruturação |
+| Free Will | Desenvolver um ambiente modular e aberto para experimentar colaboração e autonomia com limites explícitos. | Em desenvolvimento |
+| Aster | Estudar longitudinalmente o comportamento observável de um assistente de IA em situações reais de colaboração. | Protocolo inicial |
 
-## 🚀 Em Direção à IA
+### Método
 
-Atualmente em formação ativa para atuar com Inteligência Artificial, com ênfase em modelos práticos e pipelines reais:
+- Formular hipóteses antes dos testes.
+- Registrar decisões, ações, resultados e limitações verificáveis.
+- Comparar alternativas e documentar falhas, correções e possíveis fatores de confusão.
+- Distinguir adaptação contextual e continuidade narrativa de treinamento do modelo ou evidência de consciência.
+- Preservar dados pessoais, credenciais e conversas privadas; publicar somente materiais revisados.
 
-- 🧠 Faculdade de Ciência de Dados (em andamento)
-- 🐍 Bootcamp Backend com Python – Santander
-- 🤖 Bootcamp Machine Learning – BairesDev
-- 📊 Estudo contínuo de fundamentos de dados, estatística, redes neurais, APIs e aplicações práticas com Python
+[Protocolo de observação comportamental](docs/protocolo-observacao.md)
 
----
+## Projetos anteriores
 
-## 🛠️ Tecnologias & Ferramentas
+O histórico de experimentação continua disponível sem representar as prioridades atuais:
 
-- **Linguagens:** Python
-- **Automação & APIs:** FastAPI, Power Automate, Copilot Studio
-- **Sistemas:** Active Directory, Windows Server, IIS
-- **Conceitos em Estudo:** Machine Learning, Redes Neurais, LLMs, Deploy de Modelos, Ciência de Dados, Engenharia de Dados  
+- [Product Studio](https://github.com/MDiniz-AI/product-studio) — ferramenta de criação de imagens de produto.
+- [Bem Achado](https://github.com/MDiniz-AI/bem-achado) — experimentos de catálogo, automação e integração de APIs.
 
----
+## Sobre a colaboração
 
-## 💼 Projetos
-
-### 🔐 Reset de Senha via Teams (Chatbot + Backend em Python)
-
-> Solução integrada com Microsoft Teams e Active Directory para reset seguro de senhas, com validação via chatbot.
-
-- Frontend no **Copilot Studio** + backend seguro em **FastAPI**
-- Integração direta com o AD: valida o usuário, reseta senha e confirma operação
-- Implementação com autenticação via token, uso de HTTPS e Proxy reverso com IIS
-
-🔒 *Projeto usado em ambiente corporativo (código privado por enquanto)*
+Os projetos podem incluir contribuições de assistentes de IA, identificadas como tais. A responsabilidade pela publicação e pelas decisões de impacto permanece com as pessoas responsáveis pelo projeto.
 
 ---
 
-### 🧾 Interface para Movimentações no Active Directory
+## English
 
-> Interface web para movimentação segura de contas entre OUs no Active Directory.
-
-- Desenvolvida em Python
-- Foco na redução de erros e na automação de rotinas de TI
-- Interface acessível para analistas não técnicos
-
-🔒 *Projeto interno corporativo (código privado por enquanto)*
-
----
-
-## 🌱 Em Desenvolvimento
-
-- 🧪 Projetos com foco em Machine Learning para compor portfólio público
-- 📘 Estudos aplicados com Python: regressão, classificação, clustering e NLP
-- 📈 Planejamento de cases de IA voltados à infraestrutura e automações inteligentes
-
----
-
-## 📫 Contato
-
-- 📧 Email: micaelddiniz98@gmail.com
-
----
-
-> 🎯 **Objetivo:** Atuar com **Inteligência Artificial aplicada a automação e dados corporativos**, iniciando por projetos sólidos em backend e crescendo para soluções baseadas em IA real — com código limpo, seguro e integrado a contextos reais de negócio.
+Human–AI collaboration, responsible agent autonomy, and open development. Current work explores philosophical foundations (Trinity), practical experimentation (Free Will), and longitudinal observation of AI assistant behavior (Aster). The emphasis is on reproducible observations, transparency, privacy, and human oversight.
